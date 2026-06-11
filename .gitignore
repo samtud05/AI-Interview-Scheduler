@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Env / secrets — NEVER commit these
+.env
+.env.local
+*.env
+!*.env.example
+backend/.env
+frontend/.env.local
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# AWS / CDK
+cdk.out/
+*.csv
+
+# OS / editor
+.DS_Store
+*.log
+.idea/
+.vscode/
